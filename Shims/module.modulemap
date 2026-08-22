@@ -1,0 +1,4 @@
+module GlassLoupeShims {
+    header "RBShader.h"
+    export *
+}
