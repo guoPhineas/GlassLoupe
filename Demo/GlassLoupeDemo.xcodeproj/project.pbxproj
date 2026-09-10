@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		BA37FC74305171E50094A3C9 /* GlassLoupe in Frameworks */ = {isa = PBXBuildFile; productRef = BA37FC73305171E50094A3C9 /* GlassLoupe */; };
+		BA37FC77305173010094A3C9 /* GlassLoupe in Frameworks */ = {isa = PBXBuildFile; productRef = BA37FC76305173010094A3C9 /* GlassLoupe */; };
+		BA37FC803051AE580094A3C9 /* GlassLoupe in Frameworks */ = {isa = PBXBuildFile; productRef = BA37FC7F3051AE580094A3C9 /* GlassLoupe */; };
 		BA8B5A93303985C800A0983A /* GlassLoupe in Frameworks */ = {isa = PBXBuildFile; productRef = BA8B5A92303985C800A0983A /* GlassLoupe */; };
 /* End PBXBuildFile section */
 
@@ -37,6 +40,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				BA8B5A93303985C800A0983A /* GlassLoupe in Frameworks */,
+				BA37FC803051AE580094A3C9 /* GlassLoupe in Frameworks */,
+				BA37FC77305173010094A3C9 /* GlassLoupe in Frameworks */,
+				BA37FC74305171E50094A3C9 /* GlassLoupe in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,6 +85,11 @@
 				100000000000000000000012 /* GlassLoupeDemo */,
 			);
 			name = GlassLoupeDemo;
+			packageProductDependencies = (
+				BA37FC73305171E50094A3C9 /* GlassLoupe */,
+				BA37FC76305173010094A3C9 /* GlassLoupe */,
+				BA37FC7F3051AE580094A3C9 /* GlassLoupe */,
+			);
 			productName = GlassLoupeDemo;
 			productReference = 100000000000000000000011 /* GlassLoupeDemo.app */;
 			productType = "com.apple.product-type.application";
@@ -108,7 +119,7 @@
 			);
 			mainGroup = 100000000000000000000010;
 			packageReferences = (
-				BA8B5A91303985C800A0983A /* XCLocalSwiftPackageReference "../../GlassLoupe" */,
+				BA37FC7E3051AE580094A3C9 /* XCLocalSwiftPackageReference "../../GlassLoupe" */,
 			);
 			productRefGroup = 100000000000000000000013 /* Products */;
 			projectDirPath = "";
@@ -192,7 +203,10 @@
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = NP43CFP325;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -206,6 +220,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.glassloupe.demo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -218,7 +236,10 @@
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = NP43CFP325;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -232,6 +253,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.glassloupe.demo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -262,13 +287,25 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		BA8B5A91303985C800A0983A /* XCLocalSwiftPackageReference "../../GlassLoupe" */ = {
+		BA37FC7E3051AE580094A3C9 /* XCLocalSwiftPackageReference "../../GlassLoupe" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../../GlassLoupe;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		BA37FC73305171E50094A3C9 /* GlassLoupe */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GlassLoupe;
+		};
+		BA37FC76305173010094A3C9 /* GlassLoupe */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GlassLoupe;
+		};
+		BA37FC7F3051AE580094A3C9 /* GlassLoupe */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GlassLoupe;
+		};
 		BA8B5A92303985C800A0983A /* GlassLoupe */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = GlassLoupe;

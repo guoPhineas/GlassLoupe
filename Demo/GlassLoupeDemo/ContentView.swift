@@ -62,7 +62,7 @@ struct ContentView: View {
     private var loupe: some View {
         Color.clear
             .frame(width: loupeDiameter, height: loupeDiameter)
-            .glassLoupe(in: Circle())
+            .glassMonogram(in: Circle())
             .overlay {
                 Circle()
                     .stroke(.white.opacity(0.38), lineWidth: 1)
@@ -92,4 +92,70 @@ struct ContentView: View {
 #Preview {
     ContentView()
 }
+#Preview {
+    TestView()
+}
 
+struct TestView: View {
+    var body: some View {
+        ScrollView {
+            Grid {
+                GridRow {
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassMonogram(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassMenu(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassDock(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassAppIcons(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassWidgets(in: Circle())
+                }
+                GridRow {
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassFacetime(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassControlCenter(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassSiri(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassFocusBorder(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassKeyboard(in: Circle())
+                }
+                GridRow {
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassSidebar(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassControl(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassCamera(in: Circle())
+                    Color.clear
+                        .frame(width: 200, height: 200)
+                        .glassMonogram(in: Circle())
+                }
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+        }
+        .background {
+            Image("lxh")
+                .resizable()
+                .aspectRatio(contentMode: .fill)
+        }
+        .ignoresSafeArea()
+    }
+}

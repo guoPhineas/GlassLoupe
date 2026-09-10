@@ -6,6 +6,7 @@ let package = Package(
     name: "GlassLoupe",
     platforms: [
         .iOS(.v26),
+        .macOS(.v26)
     ],
     products: [
         .library(

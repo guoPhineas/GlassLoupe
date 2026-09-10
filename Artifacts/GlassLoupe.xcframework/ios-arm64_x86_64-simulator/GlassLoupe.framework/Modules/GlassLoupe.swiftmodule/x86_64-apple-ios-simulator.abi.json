@@ -52,6 +52,474 @@
             ],
             "isFromExtension": true,
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassMenu",
+            "printedName": "glassMenu(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE9glassMenu2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE9glassMenu2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassDock",
+            "printedName": "glassDock(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE9glassDock2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE9glassDock2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassAppIcons",
+            "printedName": "glassAppIcons(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE13glassAppIcons2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE13glassAppIcons2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassWidgets",
+            "printedName": "glassWidgets(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE12glassWidgets2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE12glassWidgets2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassFacetime",
+            "printedName": "glassFacetime(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE13glassFacetime2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE13glassFacetime2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassControlCenter",
+            "printedName": "glassControlCenter(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE18glassControlCenter2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE18glassControlCenter2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassSiri",
+            "printedName": "glassSiri(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE9glassSiri2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE9glassSiri2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassFocusBorder",
+            "printedName": "glassFocusBorder(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE16glassFocusBorder2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE16glassFocusBorder2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassKeyboard",
+            "printedName": "glassKeyboard(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE13glassKeyboard2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE13glassKeyboard2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassSidebar",
+            "printedName": "glassSidebar(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE12glassSidebar2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE12glassSidebar2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassControl",
+            "printedName": "glassControl(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE12glassControl2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE12glassControl2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassCamera",
+            "printedName": "glassCamera(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE11glassCamera2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE11glassCamera2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "glassMonogram",
+            "printedName": "glassMonogram(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP10GlassLoupeE13glassMonogram2inQrqd___tAA5ShapeRd__lF",
+            "mangledName": "$s7SwiftUI4ViewP10GlassLoupeE13glassMonogram2inQrqd___tAA5ShapeRd__lF",
+            "moduleName": "GlassLoupe",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : SwiftUI.Shape>",
+            "sugared_genericSig": "<Self, S where Self : SwiftUI.View, S : SwiftUI.Shape>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Protocol",

@@ -8,6 +8,19 @@ private let declarations = """
 @available(iOS 26.0, macOS 26.0, tvOS 26.0, watchOS 26.0, *)
 public struct _Glass {
   public static var loupe: SwiftUICore::_Glass { get }
+  public static var menu: SwiftUICore::_Glass { get }
+  public static var dock: SwiftUICore::_Glass { get }
+  public static var appIcons: SwiftUICore::_Glass { get }
+  public static var widgets: SwiftUICore::_Glass { get }
+  public static var facetime: SwiftUICore::_Glass { get }
+  public static var controlCenter: SwiftUICore::_Glass { get }
+  public static var siri: SwiftUICore::_Glass { get }
+  public static var focusBorder: SwiftUICore::_Glass { get }
+  public static var keyboard: SwiftUICore::_Glass { get }
+  public static var sidebar: SwiftUICore::_Glass { get }
+  public static var control: SwiftUICore::_Glass { get }
+  public static var camera: SwiftUICore::_Glass { get }
+  public static var monogram: SwiftUICore::_Glass { get }
 }
 @available(iOS 26.0, macOS 26.0, tvOS 26.0, watchOS 26.0, *)
 extension SwiftUICore::View {
